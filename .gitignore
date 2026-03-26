@@ -1,0 +1,45 @@
+# ── Generated Modelfiles (created dynamically by runner.py) ──────────────────
+Modelfile
+Modelfile_*
+
+# ── Generated remediation scripts (output of the runner) ─────────────────────
+remediation_scripts*/
+
+# ── Experiment result logs (output of the runner) ────────────────────────────
+experiment_results*/
+Results/
+
+# ── OpenSCAP scan output files ────────────────────────────────────────────────
+# cis-results.xml  is the required baseline input — generate it via oscap eval
+# before running runner.py (see README for the command).
+*.xml
+*.html
+
+# ── Generated prompt file ─────────────────────────────────────────────────────
+oscap_prompts.txt
+
+# ── Legacy result file from standalone apply_and_test.py ─────────────────────
+remediation_results.txt
+
+# ── Python cache ──────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pycache
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
